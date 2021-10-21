@@ -7,8 +7,19 @@
     "statusBar.background": "#895984",
     "statusBarItem.hoverBackground": "#a3729e",
     "statusBar.foreground": "#e7e7e7",
-    "statusBar.border": "#895984",
-    "titleBar.border": "#895984"
+    "activityBar.activeBackground": "#a3729e",
+    "activityBar.activeBorder": "#bdc09f",
+    "activityBar.background": "#a3729e",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#bdc09f",
+    "activityBarBadge.foreground": "#15202b",
+    "editorGroup.border": "#a3729e",
+    "panel.border": "#a3729e",
+    "sash.hoverBorder": "#a3729e",
+    "sideBar.border": "#a3729e",
+    "statusBarItem.remoteBackground": "#895984",
+    "statusBarItem.remoteForeground": "#e7e7e7"
   },
   "peacock.color": "#895984"
 }
