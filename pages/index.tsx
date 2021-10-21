@@ -96,6 +96,7 @@ const Home: React.SFC<HomeProps> = ({
 
 export async function getStaticProps() {
   const reports = await fetchAllReports(`place_type=state`)
+
   const lastReports = reports.filter(({ is_last: isLast }) => isLast)
   const countrySumByDay: CountrySumReport[] = reports
     .reduce<CountrySumReport[]>((acc, item) => {

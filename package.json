@@ -21,6 +21,7 @@
     "@nivo/geo": "^0.61.1",
     "@nivo/line": "^0.61.1",
     "@vx/vx": "^0.0.196",
+    "csv": "^5.5.3",
     "date-fns": "^2.11.1",
     "emotion-theming": "^10.0.27",
     "framer-motion": "^1.10.3",
@@ -41,7 +42,7 @@
     "@storybook/addons": "^5.3.18",
     "@storybook/preset-typescript": "^3.0.0",
     "@storybook/react": "^5.3.18",
-    "@types/node": "^13.13.5",
+    "@types/node": "12",
     "@types/react": "^16.9.34",
     "@types/topojson": "^3.2.2",
     "@typescript-eslint/eslint-plugin": "3",
@@ -77,5 +78,8 @@
   "lint-staged": {
     "*.js": "eslint --cache --fix",
     "*.{js,css,md}": "prettier --write"
+  },
+  "volta": {
+    "node": "12.22.7"
   }
 }

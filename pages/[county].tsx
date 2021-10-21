@@ -125,12 +125,13 @@ export async function getStaticProps({ params: { county } }) {
       history,
       lastUpdate: tables[1].import_date,
     },
+    revalidate: 24 * 60 * 60,
   }
 }
 
 export async function getStaticPaths() {
   return {
     paths: counties.map(({ initials }) => ({ params: { county: initials } })),
-    fallback: false,
+    fallback: 'blocking',
   }
 }
