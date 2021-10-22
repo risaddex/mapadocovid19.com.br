@@ -1,10 +1,13 @@
 /* eslint-disable @typescript-eslint/no-var-requires */
+
+// TODO: automatizar download do arquivo csv mais atual
+
 const parse = require('csv-parse')
 const fs = require('fs')
 const transform = require('stream-transform')
 const path = require('path')
 
-const counties = require('./counties.json')
+const counties = require('../utils/counties.json')
 
 async function run() {
   const writeStreams = new Map()
